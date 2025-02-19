@@ -106,3 +106,31 @@ control_if_else(false) {
     // ...
 }
 ```
+
+### variables
+
+variables are declared using the `var` keyword and by default are local (only for the sprite running the code), to make global variables use `global var` instead of `var`
+
+example
+
+```js
+var a = 0
+```
+
+use vars by uh using their name, its literally like every programming language ever
+
+```js
+looks_say(a)
+```
+
+## advanced stuff
+
+### custom blocks
+
+custom blocks are wip
+
+they arent done yet
+
+you can make them but not use them
+
+uh yeah
