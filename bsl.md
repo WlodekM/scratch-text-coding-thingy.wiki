@@ -12,13 +12,13 @@ in backslash every* block needs to be included first
 
 the inclde format looks like this
 
-```
+```c
 #include <"INCLUDETYPE" "PATH/URL">
 ```
 
 example:
 
-```
+```c
 #include <"blocks/js" "tw-blocks/blocks_vertical/control.js">
 ```
 this will include the control category from turbowarp
@@ -29,7 +29,7 @@ but what if you dont want to include every single category from scratch, thats w
 
 just add this to your code
 
-```
+```c
 #include <"blocks/js" "base.js">
 ```
 
@@ -41,7 +41,7 @@ hat blocks are the start of execution in scratch, blocks like `when greenflag cl
 
 the sytax for them looks like this:
 
-```
+```c
 event_whenflagclicked() {
     // ...
 }
@@ -51,7 +51,7 @@ but what if you dont want to type all that for just a simple `when greenflag cli
 
 instead of doing all that just add this
 
-```
+```js
 gf {
     // ...
 }
@@ -63,13 +63,13 @@ reporters are the basic, everyday blocks, like `move (steps) steps`
 
 the syntax for them is like calling a function in most programming languages
 
-```
+```js
 OPCODE(ARG1, ARG2, ...)
 ```
 
 for example:
 
-```
+```c
 motion_gotoxy(5, 5)
 ```
 
@@ -81,7 +81,7 @@ branch blocks (eg. if, ifelse) are like reporters but they also have branch inpu
 
 the syntax is also fairly simple
 
-```
+```js
 OPCODE(ARG1, ARG2, ...) {
     // ...
 }
@@ -89,7 +89,7 @@ OPCODE(ARG1, ARG2, ...) {
 
 for example:
 
-```
+```js
 control_if(true) {
     // ...
 }
@@ -99,7 +99,7 @@ if there are more branches just add them after
 
 example:
 
-```
+```js
 control_if_else(false) {
     // ...
 } {
