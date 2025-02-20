@@ -127,10 +127,12 @@ looks_say(a)
 
 ### custom blocks
 
-custom blocks are wip
+to make a custom block do this
 
-they arent done yet
+```
+fn blockNameHere(arg1, arg2, etc) {
+    // looks_say(arg1 + arg2) or something
+}
+```
 
-you can make them but not use them
-
-uh yeah
+use it like a reporter
