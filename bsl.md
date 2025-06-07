@@ -123,6 +123,12 @@ use vars by uh using their name, its literally like every programming language e
 looks_say(a)
 ```
 
+### operators
+
+you can use all of the basic operators from scratch via their javascript counterpart.
+
+eg. instead of `operator_equals(a, b)` you can just `a == b` or instead of `operator_not(a)` you can just `!a`
+
 ## advanced stuff
 
 ### custom blocks
