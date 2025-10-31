@@ -25,7 +25,7 @@ this will include the control category from turbowarp
 
 #### base.js
 
-but what if you dont want to include every single category from scratch, thats why i made base.js!
+but what if you dont want to include every single category from scratch? thats why i made base.js!
 
 just add this to your code
 
@@ -47,7 +47,7 @@ event_whenflagclicked() {
 }
 ```
 
-but what if you dont want to type all that for just a simple `when greenflag clicked`, thats why i added `gf {}`
+but what if you dont want to type all that for just a simple `when greenflag clicked`? for that you have `gf {}` and `start {}`, pick whichever you like the most
 
 instead of doing all that just add this
 
