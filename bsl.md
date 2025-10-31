@@ -123,6 +123,21 @@ use vars by uh using their name, its literally like every programming language e
 looks_say(a)
 ```
 
+### lists
+
+```cpp
+list list_name = {
+    1,
+    "word",
+}
+list other_list = { 1 2 3 4 } // commas arent required
+
+gf {
+list_name::push("new thing")
+looks_say(list_name::length) // 3
+looks_say(data_itemoflist(3, "list_name")) // uh yeah i havent yet made syntax for this whoops :P
+}
+```
 ### operators
 
 you can use all of the basic operators from scratch via their javascript counterpart.
@@ -142,3 +157,12 @@ fn blockNameHere(arg1, arg2, etc) {
 ```
 
 use it like a reporter
+
+you can also make warp (run without screen refresh) blocks
+
+```
+warp fn nyooom() {
+
+}
+```
+
