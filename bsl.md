@@ -10,7 +10,7 @@ it is inspired by c like programming languages such as javascript, javascript an
 
 in backslash every* block needs to be included first
 
-the inclde format looks like this
+the format for including blocks looks like this
 
 ```c
 #include <"INCLUDETYPE" "PATH/URL">
